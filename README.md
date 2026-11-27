@@ -1,16 +1,13 @@
-## Hi there 👋
+ Hi there, I'm Muhammad Arham 👋
 
-<!--
-**muhammadarhamr886-max/muhammadarhamr886-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at FAST-NUCES focused on C++ programming, Object-Oriented Design, and building structured, modular software.
 
-Here are some ideas to get you started:
+ 💻 Languages & Tools
+- **Programming:** C++, Object-Oriented Programming (OOP)
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🚀 Featured Project
+- **[The Locker Heist](https://github.com/asfandharoon179/Final_Project_OOP)** — A console-based detective mystery and word-deduction game built in C++ using OOP principles (virtual inheritance, polymorphism, custom dynamic arrays, and file I/O).
+
+#### 📫 Connect With Me
+- GitHub: [@muhammadarhamr886-max](https://github.com/muhammadarhamr886-max)
